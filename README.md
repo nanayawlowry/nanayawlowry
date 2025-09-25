@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+This is new repository getting ready for the industry
+#
 <!--
 **nanayawlowry/nanayawlowry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
